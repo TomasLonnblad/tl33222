@@ -104,7 +104,7 @@ function useAudio(enabled: boolean) {
     const init = async () => {
       try {
         ctxRef.current = new AudioContext();
-        const res = await fetch("/public/sounds/sound.ogg");
+        const res = await fetch("tl33111/public/sounds/sound.ogg");
         if (!res.ok) return;
         bufferRef.current = await ctxRef.current.decodeAudioData(
           await res.arrayBuffer(),
